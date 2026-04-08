@@ -1,4 +1,3 @@
-# Personal-Expense-Tracker---cet252
 # 💸 Expense Tracker — Client Application
 
 > A clean, responsive client-side application for managing personal expenses. Built with vanilla HTML, CSS, and JavaScript, connected to a Node.js/Express REST API.
@@ -34,7 +33,7 @@ This is the client-side application for the **Expense Tracker** project (CET252 
 ---
 
 ## 📁 Project Structure
-
+```
 
 CET252/                       # Root Folder
 │
@@ -58,7 +57,7 @@ CET252/                       # Root Folder
     ├── index.html
     └── assest/
         └── index.html
-```
+
 ---
 
 ## ▶️ How to Run the Application
